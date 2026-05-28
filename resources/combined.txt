@@ -1,0 +1,6 @@
+=== Содержимое file1.txt ===
+ice lab
+=== Содержимое file2.txt ===
+brothers o'neil
+=== Содержимое file3.txt ===
+burmalda
